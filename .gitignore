@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Environment
+.env
+
+# Generated artifacts
+output/*.md
+output/*.wav
+output/*.json
+!output/.gitkeep
+
+# Real (non-sample) logs
+data/raw/
+
+# OS
+.DS_Store
+Thumbs.db

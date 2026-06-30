@@ -1,0 +1,7 @@
+ollama>=0.3.0
+python-dotenv>=1.0.0
+rich>=13.7.0
+
+# Optional: offline text-to-speech for the spoken brief.
+# Uncomment if you want audio output (pipeline runs fine without it).
+# pyttsx3>=2.90
